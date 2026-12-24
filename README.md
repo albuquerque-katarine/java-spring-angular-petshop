@@ -1,5 +1,7 @@
 # PetShop – Sistema de Gerenciamento de Animais
 
+![PetShop](./assets/banner.png)
+
 ## Sobre o Projeto
 
 O PetShop é uma aplicação web desenvolvida para realizar o cadastro e o gerenciamento de animais de estimação.
