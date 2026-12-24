@@ -1,0 +1,121 @@
+<section class="cadastro">
+
+    <h2>Cadastro de animais</h2>
+
+    <form (ngSubmit)="salvar()">
+
+        <label>Nome do animal</label>
+
+        <input 
+            type="text"
+            name="nome"
+            [(ngModel)]="animal.nome"
+            required
+        />
+
+        <label>Espécies</label>
+
+        <select name="especie"
+            [(ngModel)]="animal.especie"
+            required
+        >
+
+            <option value="">Selecione</option>
+            <option value="Cachorro">Cachorro</option>
+            <option value="Gato">Gato</option>
+            <option value="Ave">Ave</option>
+            <option value="Outro">Outro</option>
+
+        </select>
+
+        <label>Raça</label>
+
+        <input 
+            type="text"
+            name="raca"
+            [(ngModel)]="animal.raca"            
+        />
+
+        <label>Idade</label>
+
+        <input 
+            type="number"
+            name="idade"
+            [(ngModel)]="animal.idade"
+            min="0"
+        />
+
+        <label>Nome do tutor</label>
+
+        <input 
+            type="text"
+            name="nomeTutor"
+            [(ngModel)]="animal.nomeTutor"
+            required
+        />
+
+        <label>Telefone</label>
+
+        <input 
+            type="text"
+            name="telefone"
+            [(ngModel)]="animal.telefone"
+        />
+
+        <button type="submit">Salvar</button>
+
+        <button type="button" (click)="limpar()">Limpar</button>
+
+    </form>
+
+</section>
+
+<section class="listagem">
+
+    <h2>Animais cadastrados</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Espécie</th>
+                <th>Raça</th>
+                <th>Idade</th>
+                <th>Tutor</th>
+                <th>Telefone</th>
+                <th>Ações</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            @for (item of animais; track item.id) {
+
+                <tr>
+                    <td>{{ item.id }}</td>
+                    <td>{{ item.nome }}</td>
+                    <td>{{ item.especie }}</td>
+                    <td>{{ item.raca }}</td>
+                    <td>{{ item.idade }}</td>
+                    <td>{{ item.nomeTutor }}</td>
+                    <td>{{ item.telefone }}</td>
+
+                    <td>
+
+                        <button type="button" (click)="editar(item)">Editar</button>
+                        <button type="button" (click)="excluir(item.id)">Excluir</button>
+
+                    </td>
+                </tr>
+
+            }
+
+        </tbody>
+
+    </table>
+
+</section>

@@ -1,0 +1,83 @@
+.cadastro, 
+.listagem { 
+    margin-bottom: 35px; 
+} 
+
+h2 { 
+    color: #000000; 
+    font-size: 22px; 
+    margin-bottom: 20px; 
+    text-align: left; 
+}
+
+form {
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px; 
+    max-width: 500px;
+}
+
+label { 
+    color: #000000; 
+    font-weight: bold; 
+    text-align: left; 
+} 
+
+input, 
+select { 
+    padding: 10px; 
+    border: 1px solid #cccccc; 
+    border-radius: 4px; 
+    font-size: 15px; 
+} 
+
+button { 
+    padding: 10px 15px; 
+    margin: 5px 5px 5px 0; 
+    border: 1px solid #999999; 
+    border-radius: 4px; 
+    background-color: #eeeeee; 
+    color: #000000; 
+    cursor: pointer; 
+}
+
+button:hover { 
+    background-color: #dddddd; 
+} 
+
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 15px; 
+} 
+
+th, td { 
+    border: 1px solid #cccccc; 
+    padding: 10px; 
+    text-align: left; 
+    color: #000000; 
+} 
+
+th { 
+    background-color: #eeeeee; 
+}
+
+
+@media (max-width: 768px) { 
+    .listagem { 
+        overflow-x: auto;
+    }
+
+    table { 
+        min-width: 750px; 
+    }
+
+    h1, 
+    h2, 
+    h3, 
+    p,
+    label { 
+        color: #000000; 
+        text-align: left; 
+    }
+}
